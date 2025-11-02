@@ -1,0 +1,3 @@
+﻿  rgr.cpp
+D:\Учёба\СиАОД 2 курс\rgr\rgr.cpp(503,24): warning C4244: +=: преобразование "double" в "float", возможна потеря данных
+  rgr.vcxproj -> D:\Учёба\СиАОД 2 курс\rgr\x64\Debug\rgr.exe

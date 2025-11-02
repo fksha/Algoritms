@@ -1,0 +1,3 @@
+﻿  rgr.cpp
+C:\Users\fatks\OneDrive\Рабочий стол\rgr\rgr.cpp(503,24): warning C4244: +=: преобразование "double" в "float", возможна потеря данных
+  rgr.vcxproj -> C:\Users\fatks\OneDrive\Рабочий стол\rgr\x64\Debug\rgr.exe
